@@ -139,21 +139,15 @@ BRAC University — Dhaka, Bangladesh (Jan 2022 – June 2026)<br/><br/>
 
 ---
 
+
 ## 📊 GitHub Analytics
-
 <div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=ArianThehunter&show_icons=true&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArianThehunter&layout=compact&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9"/>
-
+<img height="190em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ArianThehunter&theme=2077"/>
+<img height="190em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ArianThehunter&theme=2077"/>
 <br/><br/>
-
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=ArianThehunter&theme=github-dark-blue&background=0d1117&border=30363d&stroke=30363d&ring=1f6feb&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9" />
-
 <br/><br/>
-
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=ArianThehunter&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&area_color=1f6feb&area=true&hide_border=true" width="95%"/>
-
 </div>
 
 ---
