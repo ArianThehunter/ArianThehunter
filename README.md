@@ -1,8 +1,5 @@
-<h1 align="center">Md Readus Shalehin</h1>
-
 <p align="center">
-  <b>AI Engineer · Full-Stack Developer · Business Analyst</b><br/>
-  Building intelligent web applications and turning business data into decisions
+  <img width="100%" src="./assets/header.svg" alt="Md Readus Shalehin. AI Engineer, Full-Stack Developer, Business Analyst. Building intelligent web applications and turning business data into decisions"/>
 </p>
 
 <p align="center">
