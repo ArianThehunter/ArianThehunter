@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/md-readus-shalehin/"><img src="https://img.shields.io/badge/LinkedIn-Connect-1f6feb?style=flat-square&labelColor=30363d" alt="LinkedIn"/></a>
-  <a href="mailto:readusshalehin22@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-1f6feb?style=flat-square&labelColor=30363d" alt="Email"/></a>
-  <a href="https://github.com/ArianThehunter/ArianThehunter/blob/main/CV%20of%20Md%20Readus%20Shalehin.md"><img src="https://img.shields.io/badge/Resume-View-1f6feb?style=flat-square&labelColor=30363d" alt="Resume"/></a>
+  <a href="https://www.linkedin.com/in/md-readus-shalehin/"><img height="38" src="./assets/btn-linkedin.svg" alt="LinkedIn"/></a>
+  <a href="mailto:readusshalehin22@gmail.com"><img height="38" src="./assets/btn-email.svg" alt="Email"/></a>
+  <a href="https://github.com/ArianThehunter/ArianThehunter/blob/main/CV%20of%20Md%20Readus%20Shalehin.md"><img height="38" src="./assets/btn-resume.svg" alt="Resume"/></a>
 </p>
 
 ---
