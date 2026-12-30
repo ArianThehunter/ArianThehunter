@@ -1,183 +1,129 @@
-<div align="center">
+<h1 align="center">Md Readus Shalehin</h1>
 
-<!-- HEADER BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=220&section=header&text=Md%20Readus%20Shalehin&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20AI%20Engineer%20%7C%20Business%20Analyst&descSize=18&descAlignY=55&descAlign=50"/>
+<p align="center">
+  <b>AI Engineer · Full-Stack Developer · Business Analyst</b><br/>
+  Building intelligent web applications and turning business data into decisions
+</p>
 
-<!-- TYPING ANIMATION -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=860&height=70&lines=Full-Stack+Developer+%7C+AI+Engineer+%7C+Business+Analyst;Architecting+Scalable+Web+Apps+%26+Intelligent+AI+Systems;Bridging+Technical+Innovation+with+Business+Strategy)](https://git.io/typing-svg)
-
-<br/>
-
-<!-- SOCIAL & ACTION BADGES -->
-<a href="https://linkedin.com/in/md-readus-shalehin-00a592304"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:readusshalehin22@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-<a href="https://github.com/ArianThehunter/ArianThehunter/blob/main/CV%20of%20Md%20Readus%20Shalehin.md"><img src="https://img.shields.io/badge/📄_View_Resume-1f6feb?style=for-the-badge" alt="CV"/></a>
-<img src="https://komarev.com/ghpvc/?username=ArianThehunter&style=for-the-badge&color=1f6feb&label=PROFILE+VIEWS" alt="Profile Views"/>
-
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/md-readus-shalehin/"><img src="https://img.shields.io/badge/LinkedIn-Connect-1f6feb?style=flat-square&labelColor=30363d" alt="LinkedIn"/></a>
+  <a href="mailto:readusshalehin22@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-1f6feb?style=flat-square&labelColor=30363d" alt="Email"/></a>
+  <a href="https://github.com/ArianThehunter/ArianThehunter/blob/main/CV%20of%20Md%20Readus%20Shalehin.md"><img src="https://img.shields.io/badge/Resume-View-1f6feb?style=flat-square&labelColor=30363d" alt="Resume"/></a>
+</p>
 
 ---
 
-## 🧬 About Me
+## About me
 
-```yaml
-Name:       Md Readus Shalehin
-Degrees:    BSc in Computer Science — BRAC University (2022–2026)
-Location:   Dhaka, Bangladesh
-Roles:      Full-Stack Developer | AI Engineer | Business Analyst
-Core Focus: Scalable Web Systems, AI Models, Business Intelligence & Operations
-```
+I am a **Computer Science graduate from BRAC University**, based in **Dhaka, Bangladesh**, working where software engineering, machine learning and business operations meet. I build web applications end to end, train and evaluate predictive models, and improve the workflows a business runs on.
 
-> *"I bridge the gap between technical architecture and business growth — building intelligent web applications, training machine learning models, and optimizing complex operational workflows."*
-
-I am a **Computer Science graduate** with hands-on experience across **full-stack web development, machine learning, business analytics, and B2B operations**. 
-
-- 🚀 **Tech Stack & Engineering:** Specialized in building high-performance web systems using **FastAPI, SvelteKit, React, PostgreSQL, and Docker**.
-- 🤖 **Artificial Intelligence:** Conducted thesis research on _Machine Learning-Based Early Detection of Learning Disabilities_, specializing in predictive modeling and data analytics.
-- 💼 **Strategy & Operations:** Active **Operations Coordinator @ Global Trading**, managing international vendor procurement, cross-functional teams, and B2B communications for large-scale infrastructure projects.
+- **AI and data:** co-author of an IEEE conference paper on explainable machine learning, with a defended thesis on dyslexia screening and a focus on predictive modeling and data analytics
+- **Engineering:** full-stack systems with FastAPI, Laravel, SvelteKit, React, Next.js, PostgreSQL and Docker
+- **Business:** Operations Coordinator at Global Trading, managing international procurement, cross-functional teams and B2B communication for large-scale infrastructure projects
+- **Open to:** software engineering, full-stack, AI development and technology-driven operations roles
 
 ---
 
-## 🛠️ Tech Stack & Skills
+## What I work with
 
-<div align="center">
+<p>
+  <img src="https://skillicons.dev/icons?i=python,ts,js,php,html,css,svelte,react,nextjs,tailwind,fastapi,laravel,nodejs,flask,postgres,mysql,supabase,redis,docker,gcp,vercel,git,github,figma&perline=12" alt="Python, TypeScript, JavaScript, PHP, HTML, CSS, Svelte, React, Next.js, Tailwind CSS, FastAPI, Laravel, Node.js, Flask, PostgreSQL, MySQL, Supabase, Redis, Docker, Google Cloud, Vercel, Git, GitHub, Figma"/>
+</p>
 
-### 💻 Technologies & Developer Tools
-
-[![My Skills](https://skillicons.dev/icons?i=python,js,ts,svelte,react,fastapi,postgres,mysql,docker,git,github,gcp,html,css,tailwind,figma)](https://skillicons.dev)
-
-<br/>
-
-### 🎯 Skill Matrix
-
-| 🌐 Full-Stack & Engineering | 🤖 AI & Data Science | 📊 Business & Operations | 🤝 Leadership & Strategy |
-|:---|:---|:---|:---|
-| • Python / JavaScript / TypeScript | • Machine Learning & Deep Learning | • Business Intelligence (BI) | • Strategic Planning & Execution |
-| • FastAPI / Node.js Backend | • Data Analytics & Visualization | • B2B Vendor Management | • Cross-Functional Team Lead |
-| • SvelteKit / React Frontend | • Predictive Modeling (Scikit-Learn) | • International Procurement | • Hackathon & Event Management |
-| • PostgreSQL / MySQL Databases | • Data Pipeline Architecture | • Supply Chain Operations | • Agile / Scrum Workflows |
-| • Docker & Cloud Infrastructure | • Model Evaluation & Optimization | • Resource Allocation | • Technical Documentation |
-
-</div>
+| Area | Skills |
+| :-- | :-- |
+| **AI & data science** | Machine learning · Deep learning · Predictive modeling (Scikit-Learn) · Anomaly detection · Explainable AI (SHAP) · Model evaluation and optimization · Data pipeline architecture |
+| **Business analytics** | Business intelligence · Data analytics and visualization · KPI reporting · Requirements gathering · Advanced Excel |
+| **Frontend** | SvelteKit · React · Next.js · TypeScript · Tailwind CSS |
+| **Backend & databases** | FastAPI · Laravel · Node.js · Flask · REST APIs · JWT · Role-based access control · PostgreSQL · MySQL |
+| **Infrastructure** | Docker · Cloud infrastructure · GitHub Actions · Vercel |
+| **Operations** | B2B vendor management · International procurement · Supply chain operations · Resource allocation |
+| **Leadership** | Strategic planning and execution · Cross-functional team leadership · Hackathon and event management · Agile / Scrum · Technical documentation |
 
 ---
 
-## 🚀 Featured Projects
+## Research
 
-<div align="center">
+**[Explainable Dual-Model Framework for Rainfall Anomaly Detection using SHAP-Enhanced Machine Learning](https://doi.org/10.1109/ICECA66444.2025.11383488)**<br/>
+Co-author · Published in the proceedings of IEEE ICECA 2025
 
-| Project | Tech Stack | Description | Links |
-|:---|:---:|:---|:---:|
-| 🏠 **BashaBari** | `FastAPI` `PostgreSQL` `Docker` `REST API` | **Smart Real Estate & Rental Platform:** Backend service supporting property listings, user authentication, and localized real-estate management in Bangladesh. | [📂 Repo](https://github.com/ArianThehunter/BashaBari) |
-| 📊 **SME Insight Hub** | `SvelteKit` `FastAPI` `PostgreSQL` | **Business Intelligence Platform:** End-to-end analytics dashboard enabling Small & Medium Enterprises to track sales performance, inventory metrics, and growth forecasts. | [📂 Repo](https://github.com/ArianThehunter/SME-Insight-Hub) |
-| 🛍️ **PerfumeDecantBD** | `SvelteKit` `FastAPI` `PostgreSQL` | **E-Commerce Platform:** High-converting luxury perfume decant store tailor-made for the Bangladeshi market, featuring inventory tracking and seamless UX. | [📂 Repo](https://github.com/ArianThehunter/PerfumeDecantsBD) |
-| 💬 **Sheba Platform** | `Full-Stack` `WebSockets` `Real-Time` | **Messaging & Premium Service:** Real-time messaging hub and premium subscription engine designed for high-concurrency client communication. | [📂 Repo](https://github.com/ArianThehunter/CSE471-Sheba) |
+- Combines Isolation Forest and an Autoencoder to detect anomalies in monthly rainfall data from Rajshahi, 1980 to 2024
+- Uses SHAP to explain which seasonal and time-lag features drive each anomaly
+- The combined model reached 92% precision, 95% recall and a 94% F1-score
 
-</div>
+**Development and Web-Based Implementation of BADSQ: A Bangla Dyslexia Screening Instrument for Adolescents, with Preliminary Machine Learning Classification**<br/>
+Undergraduate thesis, team of four · Defended 2026 · Conference paper in preparation · [Platform code](https://github.com/ArianThehunter/BADSQ)
 
----
-
-## 💼 Professional & Leadership Experience
-
-<table>
-<tr>
-<td width="70" align="center">🏢</td>
-<td>
-<strong>Operations Coordinator</strong> — <em>Global Trading</em><br/>
-<sub>Nov 2025 – Present</sub>
-<ul>
-<li>Directing B2B communications and procurement with international vendors for electrical infrastructure projects.</li>
-<li>Collaborating with engineering and logistics teams to ensure zero-delay project specification delivery.</li>
-<li>Streamlining multi-vendor supply chain operations and field team coordination.</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td width="70" align="center">🤖</td>
-<td>
-<strong>Former Director of Strategic Planning</strong> — <em>Robotics Club of BRAC University (ROBU)</em><br/>
-<sub>2023 – 2024</sub>
-<ul>
-<li>Led strategic planning and execution for national-level robotics competitions hosting 200+ participants.</li>
-<li>Formulated operational roadmaps aligning student innovation goals with university objectives.</li>
-<li>Managed team budgets, cross-departmental coordination, and sponsor outreach.</li>
-</ul>
-</td>
-</tr>
-</table>
+- Early detection of learning disabilities through a self-administered Bangla screening tool, tested with 151 students from classes 6 to 8
+- Compared logistic regression, random forest and XGBoost with rule-based screening; the models reached an AUC of 0.79 to 0.82 on the extended criterion (16 positive cases)
+- My role: designed, built and deployed the web platform, and contributed to the literature review, data collection and documentation
 
 ---
 
-## 🏆 Key Achievements
+## Featured projects
 
-<div align="center">
-
-```
-🥇 Top 30 Team — SOLVIO AI Hackathon 2025 (Nationwide)
-🧭 Former Director of Strategic Planning — Robotics Club of BRAC University
-🎯 Event Director — Organized & scaled national tech competitions (200+ participants)
-🎓 Published Thesis Research — ML-based early diagnostic frameworks in healthcare/education
-```
-
-</div>
+| Project | What it is | Stack |
+| :-- | :-- | :-- |
+| **[SME Insight Hub](https://github.com/ArianThehunter/SME-Insight-Hub)**<br/>[Live demo](https://sme-insight-hub.vercel.app) | Business intelligence platform where small and medium enterprises track sales, inventory and growth forecasts, with document OCR in English and Bengali | SvelteKit · FastAPI · PostgreSQL · Docker |
+| **[BashaBari](https://github.com/ArianThehunter/BashaBari)**<br/>[Live demo](https://basha-bari-management.vercel.app/) | Property and rental management SaaS for Bangladesh, covering listings, tenants, rent collection, utility billing and financial reporting | Next.js · Laravel · PostgreSQL · Redis · Docker |
+| **[BADSQ](https://github.com/ArianThehunter/BADSQ)** | Audio-based Bangla screening platform behind my thesis, running on phones and laptops with recording, response timing and a researcher review workflow | React · TypeScript · Supabase |
+| **[PerfumeDecantsBD](https://github.com/ArianThehunter/PerfumeDecantsBD)**<br/>[Live demo](https://perfumedecantsbd.vercel.app/) | E-commerce store for luxury perfume decants in the Bangladeshi market, with guest checkout, inventory tracking and an admin dashboard | SvelteKit · Supabase · PostgreSQL · Tailwind CSS |
+| **[Sheba](https://github.com/ArianThehunter/CSE471-Sheba)** | Service marketplace connecting customers with local providers, with real-time messaging and a premium subscription tier | React · Flask · Socket.IO · PostgreSQL |
 
 ---
 
-## 🎓 Education
+## Experience
 
-<table align="center">
-<tr>
-<td align="center" width="80">🎓</td>
-<td>
-<strong>Bachelor of Science in Computer Science</strong><br/>
-BRAC University — Dhaka, Bangladesh (Jan 2022 – June 2026)<br/><br/>
-📝 <strong>Thesis:</strong> <em>"Machine Learning-Based Early Detection of Learning Disabilities in School-Age Children"</em><br/>
-📚 <strong>Core Coursework:</strong> Software Engineering · Artificial Intelligence · Machine Learning · Data Analytics · Database Systems · Algorithms
-</td>
-</tr>
-</table>
+**Operations Coordinator, Global Trading** · Nov 2025 – Present
 
----
+- Direct B2B communication and procurement with international vendors for electrical infrastructure projects
+- Work with engineering and logistics teams to deliver project specifications on time
+- Streamline multi-vendor supply chain operations and field team coordination
 
+**Director of Strategic Planning, Robotics Club of BRAC University (ROBU)** · 2023 – 2024
 
-## 📊 GitHub Analytics
-<div align="center">
-<img height="190em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ArianThehunter&theme=2077"/>
-<img height="190em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ArianThehunter&theme=2077"/>
-<br/><br/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ArianThehunter&theme=github-dark-blue&background=0d1117&border=30363d&stroke=30363d&ring=1f6feb&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9" />
-<br/><br/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ArianThehunter&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&area_color=1f6feb&area=true&hide_border=true" width="95%"/>
-</div>
+- Led planning and execution of national-level robotics competitions with 200+ participants, serving as event director
+- Created operational roadmaps aligning student innovation goals with university objectives
+- Managed team budgets, cross-departmental coordination and sponsor outreach
 
 ---
 
-## 🌐 Languages
+## Education and recognition
 
-<div align="center">
+**BSc in Computer Science, BRAC University** · Jan 2022 – Oct 2026
 
-| 🇧🇩 Bangla | 🇬🇧 English | 🇮🇳 Hindi |
-|:---:|:---:|:---:|
-| Native | Professional / Proficient | Conversational |
+- **Thesis:** BADSQ, a Bangla dyslexia screening instrument (see [Research](#research))
+- **Core coursework:** Software Engineering · Artificial Intelligence · Machine Learning · Data Analytics · Database Systems · Algorithms
 
-</div>
+**Top 30 team nationwide**, SOLVIO AI Hackathon 2025
+
+**Certification:** Small and Medium Enterprise Business Planning and Strategy, SME Foundation and BRAC Business School, 2026
+
+**Languages:** Bangla (native) · English (professional) · Hindi (conversational)
 
 ---
 
-## 📬 Let's Connect & Collaborate
+## GitHub activity
 
-<div align="center">
+<p align="center">
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ArianThehunter&theme=github_dark" alt="GitHub stats"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ArianThehunter&theme=github_dark" alt="Repositories per language"/>
+</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ArianThehunter&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak"/>
+</p>
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ArianThehunter&bg_color=0d1117&color=c9d1d9&line=1f6feb&point=58a6ff&area_color=1f6feb&area=true&hide_border=true" alt="GitHub contribution graph"/>
+</p>
 
-*I am open to software engineering, full-stack, AI development, and technology-driven operations roles.*
+---
 
-<a href="https://linkedin.com/in/md-readus-shalehin-00a592304"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:readusshalehin22@gmail.com"><img src="https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://github.com/ArianThehunter/ArianThehunter/blob/main/CV%20of%20Md%20Readus%20Shalehin.md"><img src="https://img.shields.io/badge/📄_Download_Resume-1f6feb?style=for-the-badge" alt="CV"/></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/md-readus-shalehin/">LinkedIn</a> ·
+  <a href="mailto:readusshalehin22@gmail.com">readusshalehin22@gmail.com</a> ·
+  <a href="https://github.com/ArianThehunter/ArianThehunter/blob/main/CV%20of%20Md%20Readus%20Shalehin.md">Resume</a>
+</p>
 
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=120&section=footer"/>
-
-<sub>⚡ Engineered with precision — Bridging Full-Stack Code, AI, and Business Strategy</sub>
-
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ArianThehunter&label=Profile%20views&color=1f6feb&style=flat-square" alt="Profile views"/>
+</p>
